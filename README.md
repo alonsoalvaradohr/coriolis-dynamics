@@ -1,10 +1,10 @@
-# Proyecto 07: Demostración de la Aceleración y Fuerza de Coriolis
+# Coriolis Dynamics
 
-**Dominio:** Física Matemática / Mecánica Clásica  
-**Estado:** FASE 1: ESTRUCTURA MINIMA CREADA / PENDIENTE DE ESPECIFICACION DETALLADA  
-**Gobernanza Raíz:** [../README.md](../README.md) | [../GOAL.md](../GOAL.md) | [../AGENTS.md](../AGENTS.md) | [../PLAN.md](../PLAN.md)
+**Cinemática y dinámica en marcos rotatorios**
 
----
+**Estado:** En desarrollo; no hay dossier final publicado. · `TATTO-07`
+
+[Atlas de ingeniería visual](https://github.com/alonsoalvaradohr/engineering-visual-atlas) · [Objetivo](GOAL.md) · [Plan](PLAN.md)
 
 ## 1. Alcance Preliminar
 
@@ -32,3 +32,11 @@ Derivación vectorial rigurosa de la cinemática en marcos de referencia rotator
 ├── simulations/       # Modelos verificables (python, matlab)
 └── attachments/       # Entregables consolidados
 ```
+
+## Próximo entregable
+
+Especificar y validar la derivación vectorial y una lámina reproducible de los marcos de referencia. No se declara una prueba o simulación completa hasta que exista evidencia.
+
+---
+
+**Licencia:** [licencia publicada del Atlas (CERN-OHL-S-2.0)](https://github.com/alonsoalvaradohr/engineering-visual-atlas/blob/main/LICENSE). Este repositorio independiente no incorpora actualmente un archivo `LICENSE` propio; el enlace no amplía por sí mismo los permisos de reutilización.
